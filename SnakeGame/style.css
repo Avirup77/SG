@@ -1,0 +1,25 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #111;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+canvas {
+    background: black;
+    box-shadow: 0 0 20px lime;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+#score {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
